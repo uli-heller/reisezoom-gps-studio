@@ -1,6 +1,16 @@
 Beobachtungen mit Ubuntu-24.04
 ==============================
 
+## Start
+
+Zum Starten muß man aktuell so vorgehen:
+
+```
+. .venv/bin/activate
+pip install -r requirements.txt
+python app.py
+```
+
 ## Fehler beim "Rendern"
 
 - Browser für Render fehlt -> $HOME/.cache/ms-playwright
